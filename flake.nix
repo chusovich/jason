@@ -1,8 +1,8 @@
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05-small";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable-small";
     nix-core = {
-      url = "github:chusovich/nix-core/v2026.11.0";
+      url = "github:chusovich/nix-core/v2026.12.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -14,7 +14,6 @@
       modules = [
         nix-core.nixosModules.default
         ./configuration.nix
-        ./hardware-configuration.nix
       ];
     };
   };
