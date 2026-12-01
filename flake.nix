@@ -9,7 +9,7 @@
 
   outputs = { self, nixpkgs, nix-core, ... }: {
     nixosConfigurations.jason= nixpkgs.lib.nixosSystem {
-      system = "x86_64-linux";
+      system = "aarch64-linux";
 
       modules = [
         nix-core.nixosModules.default

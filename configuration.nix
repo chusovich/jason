@@ -5,6 +5,7 @@
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
       ./containers/beszel-hub.nix
+      ./containers/otbr.nix
     ];
 
   # Use the extlinux boot loader. (NixOS wants to enable GRUB by default)
